@@ -1,0 +1,22 @@
+# Visual brainstorming session files (ephemeral)
+.superpowers/
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+*.log
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
